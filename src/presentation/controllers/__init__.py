@@ -1,0 +1,7 @@
+from src.presentation.controllers.pos_controller import POSController
+from src.presentation.controllers.product_controller import ProductController
+from src.presentation.controllers.report_controller import ReportController
+from src.presentation.controllers.user_controller import UserController
+from src.presentation.controllers.customer_controller import CustomerController
+from src.presentation.controllers.inventory_controller import InventoryController
+from src.presentation.controllers.return_controller import ReturnController
